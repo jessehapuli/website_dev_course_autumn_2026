@@ -1,0 +1,111 @@
+.footer {
+    background-color: black;
+}
+
+@keyframes myAnimation {
+0% {
+    transform: rotate(0deg);
+    left: 0px;
+}
+25% {
+    transform: rotate(20deg);
+    left: 0px;
+}
+50% {
+    transform: rotate(0deg);
+    left: 500px;
+}
+55% {
+    transform: rotate(0deg);
+    left: 500px;
+}
+70% {
+    transform: rotate(0deg);
+    left: 500px;
+    background: rgb(255, 13, 0);
+}
+100% {
+    transform: rotate(-360deg);
+    left: 0px;
+}
+}
+
+.animation {
+    width: 70px;
+    height: 47px;
+    border-radius: 5px;
+    background-color: #04AA6D;
+    color: #ffff;
+    animation-name: myAnimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    position: relative;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.mySlides {display:none;}
+
+.background {
+    background-color:burlywood;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+
+.hero {
+    width:75%;
+    height:600px;
+    border-radius: 5px;
+}
+
+.content {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    
+    .column {
+      flex: 1;
+      padding: 10px;
+    }
+    
+    @media (max-width: 600px) {
+      .column {
+        flex: 100%;
+      }
+    }
+
+nav {
+    background-color: gray;
+    position: sticky;
+}
+
+.head {
+    background-color: rgb(95, 220, 95);
+}
+
+table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    
+    th {
+      background-color: #f2f2f2;
+    }
+
+.content {
+  padding: 20px;
+  margin: 10px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}

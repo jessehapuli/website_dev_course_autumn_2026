@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/java.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Cafe</title>
+</head>
+<body class="background">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img class="rounded-circle" src="images/java.png" height="50" width="50"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="order.html">Order table</a></li>
+                        <div class="animation"><p>Sale!</p></div>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="head">
+        <br>
+        <p></p>
+        <br>
+        <br>
+        <h1>welcome to Some french style cafe</h1>
+        <br>
+        <!--
+        -->
+        <img class="hero" src="images/cofe.jpg" alt="cofe.jpg">
+    </div>
+
+    <div class="content">
+        <h3>Our story:</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    </div>
+
+<!-- Carousel -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/cofe.jpg" alt="Los Angeles" class="d-block w-25" height="250">
+    </div>
+    <div class="carousel-item">
+      <img src="images/coffee.jpg" alt="Chicago" class="d-block w-25" height="250">
+    </div>
+    <div class="carousel-item">
+      <img src="images/americano.jpg" alt="New York" class="d-block w-25" height="250">
+    </div>
+  </div>
+
+  <!-- Left and right controls/icons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+    <div class="content">
+        <div class="menu">
+            <ul>
+                <li><h3>Menu:</h3></li>
+                <li>cofe:</li>
+                    <li>expresso 2.99€/2dl</li>
+                    <li>capeccino 2.30€/2dl</li>
+                    <li>americano 2.50€/2dl</li>
+                    <li>standard 0.60€/2dl</li>
+            </ul>
+            <ul>
+                    <li>milk 0.20€</li>
+                    <li>cream 0.35€</li>
+                    <li>sugar 0.10€</li>
+                    <li>whipped cream 0.20€</li>
+            </ul>
+            <ul>
+                    <li>pastry:</li>
+                    <li>macron 3.99€/4pkl</li>
+            </ul>
+            <ul>
+                    <li>others:</li>
+                    <li>softdrinks: 1.99€/6dl</li>
+                    <li>cokicoka</li>
+                    <li>sprite</li>
+                    <li>fanta</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <table class="table">
+            <tr>
+                <td><p>gmail: ravintola@gmail.com</p></td>
+                <td><p>instagram: ravintola@gmail.com</p></td>
+            </tr>
+            <tr>
+                <td><p>puh: +08773475</p></td>
+                <td><p>X: ravintola@gmail.com</p></td>
+            </tr>
+            <tr>
+                <td><a href="#" class="btn btn-primary">Learn More</a></td>
+                <td><p>facebook: ravintolaaravintola</p></td>
+            </tr>
+        </table>
+    </div>
+
+    <!--to do: colors finish style, add responsiveness-->
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</html>
